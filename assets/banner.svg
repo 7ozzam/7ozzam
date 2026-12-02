@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img" aria-labelledby="title desc">
+  <title id="title">Hossam Abdallah</title>
+  <desc id="desc">Head of Engineering at estaie. Product engineer in Alexandria. Bilingual TypeScript systems for Egyptian Arabic and English.</desc>
+  <rect width="1200" height="470" rx="28" fill="#12110e"/>
+  <circle cx="1120" cy="-20" r="220" fill="#e4b15a" opacity="0.09"/>
+  <circle cx="1040" cy="430" r="140" fill="#e4b15a" opacity="0.05"/>
+  <rect x="48" y="44" width="8" height="382" rx="4" fill="#e4b15a"/>
+  <text x="84" y="92" fill="#a39888" font-family="Segoe UI, Ubuntu, sans-serif" font-size="16" letter-spacing="5">ALEXANDRIA</text>
+  <text x="84" y="168" fill="#f4efe6" font-family="Segoe UI, Ubuntu, sans-serif" font-size="62" font-weight="700">Hossam Abdallah</text>
+  <text x="84" y="220" fill="#e4b15a" font-family="Segoe UI, Ubuntu, sans-serif" font-size="26">Head of Engineering at estaie</text>
+  <text x="84" y="272" fill="#d9d0c3" font-family="Segoe UI, Ubuntu, sans-serif" font-size="22">Hands-on product engineering. TypeScript from the API to the phone.</text>
+  <text x="84" y="308" fill="#d9d0c3" font-family="Segoe UI, Ubuntu, sans-serif" font-size="22">Egyptian Arabic and English, on a phone, in production.</text>
+  <text x="84" y="352" fill="#8a8175" font-family="Segoe UI, Ubuntu, sans-serif" font-size="16">Previously VP of Engineering at Woovl</text>
+  <g font-family="Segoe UI, Ubuntu, sans-serif" font-size="16" fill="#f4efe6">
+    <rect x="84" y="386" width="148" height="40" rx="20" fill="#1c1a16" stroke="#3a342c"/>
+    <text x="158" y="412" text-anchor="middle">TypeScript</text>
+    <rect x="244" y="386" width="112" height="40" rx="20" fill="#1c1a16" stroke="#3a342c"/>
+    <text x="300" y="412" text-anchor="middle">NestJS</text>
+    <rect x="368" y="386" width="124" height="40" rx="20" fill="#1c1a16" stroke="#3a342c"/>
+    <text x="430" y="412" text-anchor="middle">Next.js</text>
+    <rect x="504" y="386" width="156" height="40" rx="20" fill="#1c1a16" stroke="#3a342c"/>
+    <text x="582" y="412" text-anchor="middle">PostgreSQL</text>
+    <rect x="672" y="386" width="104" height="40" rx="20" fill="#1c1a16" stroke="#3a342c"/>
+    <text x="724" y="412" text-anchor="middle">Redis</text>
+    <rect x="788" y="386" width="118" height="40" rx="20" fill="#1c1a16" stroke="#3a342c"/>
+    <text x="847" y="412" text-anchor="middle">Docker</text>
+  </g>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="expTitle expDesc">
+  <title id="expTitle">Expertise</title>
+  <desc id="expDesc">Product systems, Arabic-first products, production infrastructure, applied AI, and hands-on engineering leadership.</desc>
+  <rect width="1200" height="640" fill="none"/>
+  <text x="0" y="28" fill="#8a8175" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14" letter-spacing="4">EXPERTISE</text>
+
+  <g font-family="Segoe UI, Ubuntu, sans-serif">
+    <rect x="0" y="48" width="592" height="230" rx="22" fill="#12110e"/>
+    <text x="28" y="88" fill="#e4b15a" font-size="13" letter-spacing="2">01</text>
+    <text x="28" y="126" fill="#f4efe6" font-size="24" font-weight="700">Product systems</text>
+    <text x="28" y="166" fill="#d9d0c3" font-size="17">NestJS and Next.js in one TypeScript codebase.</text>
+    <text x="28" y="192" fill="#d9d0c3" font-size="17">Customer app, backoffice, and the API</text>
+    <text x="28" y="218" fill="#d9d0c3" font-size="17">that serves both.</text>
+
+    <rect x="608" y="48" width="592" height="230" rx="22" fill="#12110e"/>
+    <text x="636" y="88" fill="#e4b15a" font-size="13" letter-spacing="2">02</text>
+    <text x="636" y="126" fill="#f4efe6" font-size="24" font-weight="700">Arabic-first products</text>
+    <text x="636" y="166" fill="#d9d0c3" font-size="17">Egyptian Arabic is the default, not a later pass.</text>
+    <text x="636" y="192" fill="#d9d0c3" font-size="17">RTL and LTR, phone first, and the locale</text>
+    <text x="636" y="218" fill="#d9d0c3" font-size="17">stays out of the URL.</text>
+
+    <rect x="0" y="294" width="592" height="230" rx="22" fill="#12110e"/>
+    <text x="28" y="334" fill="#e4b15a" font-size="13" letter-spacing="2">03</text>
+    <text x="28" y="372" fill="#f4efe6" font-size="24" font-weight="700">Production</text>
+    <text x="28" y="412" fill="#d9d0c3" font-size="17">PostgreSQL, Redis queues, object storage,</text>
+    <text x="28" y="438" fill="#d9d0c3" font-size="17">and search. Docker on a host I can SSH into.</text>
+    <text x="28" y="464" fill="#d9d0c3" font-size="17">The data stays on that stack.</text>
+
+    <rect x="608" y="294" width="592" height="230" rx="22" fill="#12110e"/>
+    <text x="636" y="334" fill="#e4b15a" font-size="13" letter-spacing="2">04</text>
+    <text x="636" y="372" fill="#f4efe6" font-size="24" font-weight="700">Applied AI</text>
+    <text x="636" y="412" fill="#d9d0c3" font-size="17">Agent skills, retrieval, and model adapters</text>
+    <text x="636" y="438" fill="#d9d0c3" font-size="17">inside the product. Masri, in public, writes</text>
+    <text x="636" y="464" fill="#d9d0c3" font-size="17">natural Egyptian Arabic.</text>
+  </g>
+
+  <rect x="0" y="540" width="1200" height="100" rx="22" fill="#12110e"/>
+  <text x="28" y="582" fill="#e4b15a" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13" letter-spacing="2">05  ·  LEADERSHIP</text>
+  <text x="28" y="614" fill="#f4efe6" font-family="Segoe UI, Ubuntu, sans-serif" font-size="22" font-weight="700">I lead the engineering and still write the critical path.</text>
+</svg>
