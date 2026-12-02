@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="124" viewBox="0 0 1000 124" role="img" aria-label="Stack: TypeScript, NestJS, Next.js, React, Node.js, PostgreSQL, Redis, Docker, Tailwind, TypeORM, BullMQ, Meilisearch, Socket.io, Caddy, MinIO">
-  <rect width="1000" height="124" fill="#0d1117"/>
-  <rect x="0" y="0" width="1000" height="108" rx="12" fill="#161b22" stroke="#30363d"/>
-  <text x="22" y="32" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="start" letter-spacing="2.2">STACK</text>
-  <text x="22" y="64" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" text-anchor="start" letter-spacing="0">TypeScript   ·   NestJS   ·   Next.js   ·   React   ·   Node.js   ·   PostgreSQL   ·   Redis</text>
-  <text x="22" y="88" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" text-anchor="start" letter-spacing="0">Docker   ·   Tailwind   ·   TypeORM   ·   BullMQ   ·   Meilisearch   ·   Socket.io   ·   Caddy   ·   MinIO</text>
-</svg>
