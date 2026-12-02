@@ -5,17 +5,12 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/quote-dark.svg">
-  <img alt="I lead the engineering and still write the critical path. بقود الهندسة، ولسه بكتب الكود الأساسي بنفسي." src="assets/quote-light.svg" width="100%">
+  <img alt="I lead the engineering and still write the critical path. بقود الهندسة، ولسه بكتب المسار الأصعب بنفسي." src="assets/quote-light.svg" width="100%">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/section-expertise-dark.svg">
-  <img alt="Expertise" src="assets/section-expertise-light.svg" width="100%">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/expertise-dark.svg">
-  <img alt="Product systems: NestJS and Next.js, one codebase, the API, the customer app, and the backoffice. Arabic-first: Egyptian Arabic is the default, phone first, RTL and LTR. Production: PostgreSQL, Redis, and search, Docker on a host I run. Applied AI: skills, retrieval, and adapters, built into the product. I lead the engineering and still write the critical path." src="assets/expertise-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/balance-dark.svg">
+  <img alt="Leadership 45: direction, architecture, and delivery. Execution 55: the system, the code, and the hardest path." src="assets/balance-light.svg" width="100%">
 </picture>
 
 <picture>
@@ -28,15 +23,6 @@
     <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,nestjs,nextjs,react,nodejs,postgres,redis,docker,tailwind,git&theme=dark&perline=5">
     <img alt="TypeScript, NestJS, Next.js, React, Node.js, PostgreSQL, Redis, Docker, Tailwind, Git" src="https://skillicons.dev/icons?i=ts,nestjs,nextjs,react,nodejs,postgres,redis,docker,tailwind,git&theme=light&perline=5">
   </picture>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/TypeORM-FE0902?style=for-the-badge&logo=typeorm&logoColor=white" alt="TypeORM">
-  <img src="https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white" alt="Socket.io">
-  <img src="https://img.shields.io/badge/Meilisearch-FF5CAA?style=for-the-badge&logo=meilisearch&logoColor=white" alt="Meilisearch">
-  <img src="https://img.shields.io/badge/Caddy-1F88C0?style=for-the-badge&logo=caddy&logoColor=white" alt="Caddy">
-  <img src="https://img.shields.io/badge/MinIO-C72E49?style=for-the-badge&logo=minio&logoColor=white" alt="MinIO">
-  <img src="https://img.shields.io/badge/BullMQ-E5261C?style=for-the-badge&logoColor=white" alt="BullMQ">
 </p>
 
 <picture>
