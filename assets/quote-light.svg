@@ -1,9 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="228" viewBox="0 0 1000 228" role="img" aria-label="بشتغل على منتجات لازم تشتغل بالمصري والإنجليزي، على الموبايل، وفي البرودكشن.">
-  <rect width="1000" height="228" fill="#ffffff"/>
-  <rect x="0" y="0" width="1000" height="212" rx="16" fill="#f6f8fa" stroke="#d0d7de"/>
-  <text x="36" y="118" fill="#d8dee4" font-family="Georgia, &quot;Times New Roman&quot;, serif" font-size="96" font-weight="700">«</text>
-  <text x="960" y="78" fill="#1f2328" font-family="&quot;SF Arabic&quot;, &quot;Geeza Pro&quot;, &quot;Noto Naskh Arabic&quot;, &quot;Segoe UI&quot;, Tahoma, sans-serif" font-size="26" font-weight="600" text-anchor="start" direction="rtl" unicode-bidi="plaintext" xml:lang="ar">بشتغل على منتجات لازم تشتغل بالمصري والإنجليزي،</text>
-  <text x="960" y="118" fill="#1f2328" font-family="&quot;SF Arabic&quot;, &quot;Geeza Pro&quot;, &quot;Noto Naskh Arabic&quot;, &quot;Segoe UI&quot;, Tahoma, sans-serif" font-size="26" font-weight="600" text-anchor="start" direction="rtl" unicode-bidi="plaintext" xml:lang="ar">على الموبايل، وفي البرودكشن.</text>
-  <rect x="120" y="148" width="72" height="2" fill="#1f2328"/>
-  <text x="120" y="182" fill="#424a53" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="17" font-weight="500">Hands-on product engineering. Arabic and English, from the API to the phone.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="236" viewBox="0 0 1000 236" role="img" aria-label="I lead the engineering and still write the critical path. بقود الهندسة، ولسه بكتب الكود الأساسي بنفسي.">
+  <rect width="1000" height="236" fill="#ffffff"/>
+  <rect x="0" y="0" width="1000" height="220" rx="16" fill="#f6f8fa" stroke="#d0d7de"/>
+  <text x="36" y="72" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="32" font-weight="600">I lead the engineering</text>
+  <text x="36" y="116" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="32" font-weight="600">and still write the critical path.</text>
+  <rect x="36" y="142" width="48" height="2" fill="#1f2328"/>
+  <text x="964" y="186" fill="#424a53" font-family="&quot;SF Arabic&quot;, &quot;Geeza Pro&quot;, &quot;Noto Naskh Arabic&quot;, &quot;Segoe UI&quot;, Tahoma, sans-serif" font-size="26" font-weight="600" text-anchor="start" direction="rtl" unicode-bidi="plaintext" xml:lang="ar">بقود الهندسة، ولسه بكتب الكود الأساسي بنفسي.</text>
 </svg>

@@ -5,7 +5,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/quote-dark.svg">
-  <img alt="بشتغل على منتجات لازم تشتغل بالمصري والإنجليزي، على الموبايل، وفي البرودكشن. Hands-on product engineering. Arabic and English, from the API to the phone." src="assets/quote-light.svg" width="100%">
+  <img alt="I lead the engineering and still write the critical path. بقود الهندسة، ولسه بكتب الكود الأساسي بنفسي." src="assets/quote-light.svg" width="100%">
 </picture>
 
 <picture>
