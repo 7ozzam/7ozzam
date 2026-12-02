@@ -1,47 +1,34 @@
-# Hossam Abdallah
-
-Head of Engineering, estaie · Alexandria
-
-Hands-on product engineering. Egyptian Arabic and English, from the API to the phone.
-
-Previously VP of Engineering, Woovl.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img alt="Hossam Abdallah. Head of Engineering at estaie, Alexandria. Hands-on product engineering. Arabic and English, from the API to the phone." src="assets/header-light.svg" width="100%">
+</picture>
 
 بشتغل على منتجات لازم تشتغل بالمصري والإنجليزي، على الموبايل، وفي البرودكشن.
 
-### Expertise
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/expertise-dark.svg">
+  <img alt="Expertise. Product systems: NestJS and Next.js, one codebase, the API, the customer app, and the backoffice. Arabic-first: Egyptian Arabic is the default, phone first, RTL and LTR. Production: PostgreSQL, Redis, and search, Docker on a host I run. Applied AI: skills, retrieval, and adapters, built into the product. I lead the engineering and still write the critical path." src="assets/expertise-light.svg" width="100%">
+</picture>
 
-**Product systems**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img alt="Stack: TypeScript, NestJS, Next.js, React, Node.js, PostgreSQL, Redis, Docker, Tailwind, TypeORM, BullMQ, Meilisearch, Socket.io, Caddy, and MinIO." src="assets/stack-light.svg" width="100%">
+</picture>
 
-NestJS and Next.js in one TypeScript codebase: the API, the customer app, and the backoffice.
+<a href="https://github.com/7ozzam/masri-writing-skill">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/masri-dark.svg">
+    <img alt="Masri. An agent skill for natural Egyptian Arabic." src="assets/masri-light.svg" width="100%">
+  </picture>
+</a>
 
-**Arabic-first**
-
-Egyptian Arabic is the default locale. RTL and LTR, phone first, and the locale stays out of the URL.
-
-**Production**
-
-PostgreSQL, Redis, object storage, and search. Docker on a host I run.
-
-**Applied AI**
-
-Agent skills, retrieval, and model adapters inside the product.
-
-I lead the engineering and still write the critical path.
-
-### Stack
-
-`TypeScript` `NestJS` `Next.js` `React` `Node.js` `PostgreSQL` `Redis` `Docker` `Tailwind` `TypeORM` `BullMQ` `Meilisearch` `Socket.io` `Caddy` `MinIO`
-
-### Selected work
-
-**[Masri](https://github.com/7ozzam/masri-writing-skill)**
-
-An agent skill for writing and editing natural Egyptian Arabic.
+<a href="https://github.com/7ozzam/ai-presentation">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/leverage-dark.svg">
+    <img alt="The Leverage Gap. Fifteen slides. English and Arabic. One file." src="assets/leverage-light.svg" width="100%">
+  </picture>
+</a>
 
 `npx skills add 7ozzam/masri-writing-skill --skill masri-writing`
-
-**[The Leverage Gap](https://github.com/7ozzam/ai-presentation)**
-
-A single-file presentation. Fifteen slides, English and Arabic.
 
 [LinkedIn](https://linkedin.com/in/7ozzam)

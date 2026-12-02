@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="112" viewBox="0 0 1000 112" role="img" aria-label="Masri. An agent skill for natural Egyptian Arabic.">
+  <rect width="1000" height="112" fill="#0d1117"/>
+  <rect x="0" y="0" width="1000" height="96" rx="12" fill="#161b22" stroke="#30363d"/>
+  <rect x="22" y="22" width="24" height="2" fill="#e6edf3"/>
+  <text x="22" y="54" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="20" font-weight="600" text-anchor="start" letter-spacing="0">Masri</text>
+  <text x="22" y="78" fill="#b1bac4" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" letter-spacing="0">An agent skill for natural Egyptian Arabic.</text>
+  <text x="936" y="58" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" text-anchor="end" letter-spacing="0">View</text>
+  <path d="M952 54 H972 M964 46 L972 54 L964 62" fill="none" stroke="#8b949e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
