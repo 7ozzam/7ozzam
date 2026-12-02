@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="56" viewBox="0 0 1000 56" role="img" aria-label="Stack">
+  <rect width="1000" height="56" fill="#0d1117"/>
+  <rect x="0" y="8" width="1000" height="40" rx="10" fill="#161b22" stroke="#30363d"/>
+  <rect x="18" y="26" width="22" height="3" fill="#e6edf3"/>
+    <text x="52" y="33" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" text-anchor="start" letter-spacing="2.4">STACK</text>
+</svg>

@@ -1,8 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="206" viewBox="0 0 1000 206" role="img" aria-label="Hossam Abdallah, Head of Engineering at estaie, Alexandria">
-  <rect width="1000" height="206" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="132" viewBox="0 0 1000 132" role="img" aria-label="Hossam Abdallah, Head of Engineering at estaie, Alexandria">
+  <rect width="1000" height="132" fill="#ffffff"/>
   <text x="2" y="62" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="52" font-weight="600" text-anchor="start" letter-spacing="0">Hossam Abdallah</text>
   <text x="2" y="106" fill="#424a53" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" text-anchor="start" letter-spacing="0">Head of Engineering, estaie</text>
   <text x="998" y="106" fill="#656d76" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="end" letter-spacing="0">Alexandria</text>
-  <rect x="2" y="132" width="996" height="1" fill="#d0d7de"/>
-  <text x="2" y="176" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" letter-spacing="0">Hands-on product engineering. Arabic and English, from the API to the phone.</text>
 </svg>
